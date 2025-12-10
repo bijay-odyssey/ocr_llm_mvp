@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>OCR + LLM MVP</title>
+</head>
+<body>
+  <h2>Upload Image for OCR + LLM Processing</h2>
+  <form action="/process" method="POST" enctype="multipart/form-data">
+      <input type="file" name="image" required>
+      <button type="submit">Upload</button>
+  </form>
+
+  {% if result %}
+  <h3>Extracted Text:</h3>
+  <pre>{{ extracted_text }}</pre>
+
+  <h3>LLM Output:</h3>
+  <pre>{{ result }}</pre>
+  {% endif %}
+</body>
+</html>
