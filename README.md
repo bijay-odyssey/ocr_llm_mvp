@@ -72,3 +72,36 @@ brew install tesseract
 
 ---
 
+## Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/bijay-odyssey/ocr_llm_mvp.git
+cd ocr_llm_mvp
+```
+
+2. Create and activate a virtual environment:
+
+```bash
+python -m venv venv
+source venv/bin/activate   # macOS/Linux
+venv\Scripts\activate      # Windows
+```
+
+3. Install dependencies:
+
+```bash
+pip install flask pytesseract pillow groq
+```
+
+4. Set your Groq API key
+   Replace the placeholder in `app.py`:
+
+```python
+client = Groq(api_key="YOUR_API_KEY")
+```
+
+(Recommended: load it from environment variables instead of hardcoding.)
+
+---
