@@ -105,3 +105,70 @@ client = Groq(api_key="YOUR_API_KEY")
 (Recommended: load it from environment variables instead of hardcoding.)
 
 ---
+
+
+## Running the Application
+
+```bash
+python app.py
+```
+
+The app will start on:
+
+```
+http://127.0.0.1:5000
+```
+
+---
+
+## Usage
+
+1. Open the application in your browser
+2. Upload an image containing text
+3. Submit the form
+4. View:
+
+   * Raw OCR-extracted text
+   * LLM-generated structured summary
+
+---
+
+## Example Output
+
+The LLM attempts to identify:
+
+* Names
+* Dates
+* Phone numbers
+* Email addresses
+* Physical addresses
+
+Results depend on OCR quality and image clarity.
+
+---
+
+## Notes and Limitations
+
+* OCR accuracy depends heavily on image resolution and text clarity
+* This is an MVP and not production-hardened
+* API keys should not be committed to source control
+* Error handling and validation are minimal
+
+---
+
+## Future Improvements
+
+* Environment-based configuration
+* Better OCR preprocessing (grayscale, thresholding)
+* Support for PDFs and multi-page documents
+* Structured JSON output from the LLM
+* Authentication and file size limits
+
+---
+
+## License
+
+This project is provided as-is for learning and experimentation purposes.
+
+---
+ 
