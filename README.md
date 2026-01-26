@@ -20,3 +20,55 @@ The application:
 * Minimal setup for rapid prototyping
 
 ---
+
+## Tech Stack
+
+* **Backend:** Flask (Python)
+* **OCR:** Tesseract OCR (`pytesseract`, `Pillow`)
+* **LLM:** Groq API (Llama 3)
+* **Frontend:** HTML (Jinja2 templates)
+
+---
+
+## Project Structure
+
+```
+ocr_llm_mvp/
+│
+├── app.py                 # Flask application
+├── templates/
+│   └── index.html         # Upload form and results display
+├── requirements.txt       # Python dependencies (recommended)
+└── README.md
+```
+
+---
+
+## Prerequisites
+
+* Python 3.9+
+* Tesseract OCR installed on your system
+* Groq API key
+
+### Install Tesseract
+
+**Ubuntu/Debian**
+
+```bash
+sudo apt update
+sudo apt install tesseract-ocr
+```
+
+**macOS (Homebrew)**
+
+```bash
+brew install tesseract
+```
+
+**Windows**
+
+* Download and install from the official Tesseract repository
+* Ensure `tesseract` is added to your system PATH
+
+---
+
